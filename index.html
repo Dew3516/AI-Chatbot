@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Chatbot</title>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@48,400,1,0" />
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <button id="chatbot-toggler">
+    <span class="material-symbols-rounded">mode_comment</span>
+    <span class="material-symbols-rounded">close</span>
+  </button>
+ 
+  <div class="chat-container">
+
+    <!-- Chat Header -->
+    <div class="chat-header">
+      <img src="src/chatbot.png" alt="Chatbot Icon" width="50" height="50" class="chatbot-icon">
+      <div class="header-info">
+        <h1 class="logo-text">Chatbot</h1>
+      </div>
+      <button id="close-chat" class="close-chat material-symbols-rounded toggle-icon">
+        keyboard_arrow_down
+      </button>
+    </div>
+
+    <!-- Chat Body -->
+    <div class="chat-body">
+
+      <div class="message bot-message">
+        <img src="src/chatbot.png" alt="Bot Icon" width="50" height="50" class="user-icon">
+        <div class="message-text">
+          Hello!👋🏻 <br> How can I assist you today?
+        </div>
+      </div>
+
+      <!--<div class="message user-message">
+        <div class="message-text">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        </div>
+      </div>
+
+      <div class="message bot-message thinking">
+        <img src="src/chatbot.png" alt="Bot Icon" width="50" height="50" class="user-icon">
+        <div class="message-text">
+          <div class="thinking-indicator">
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+          </div>
+        </div>
+      </div>--->
+
+    </div><!-- ✅ close chat-body -->
+
+    <!-- Chat Footer -->
+    <div class="chat-footer">
+      <form action="#" class="chatform">
+        <textarea placeholder="Message...." class="message-input" required></textarea>
+        <div class="chat-controls">
+          <!--<button type="button" class="material-symbols-rounded toggle-icon">sentiment_satisfied</button>-->
+          <div class="file-upload-wrapper ">
+            <input type ="file" accept="image/*" id="file-input" hidden>
+            <img src="#" >
+            <button type="button" id="file-upload" class="material-symbols-rounded toggle-icon">attach_file</button>
+            <button type="button" id="file-cancel" class="material-symbols-rounded toggle-icon">close</button>
+          </div>
+          <button type="submit" id="send-msg" class="material-symbols-rounded toggle-icon">arrow_upward</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
